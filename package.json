@@ -1,0 +1,13 @@
+{
+  "name": "welcome-bot",
+  "version": "1.0.0",
+  "description": "Discord bot that mentions a new member in 7 channels",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.6.1"
+  }
+}

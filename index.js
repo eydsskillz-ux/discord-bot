@@ -40,7 +40,14 @@ client.on('guildMemberAdd', async (member) => {
         continue;
       }
 
-      await channel.send(`<@${member.id}>`);
+      // SEND MESSAGE
+      const msg = await channel.send(`<@${member.id}>`);
+
+      // DELETE AFTER 2 SECONDS
+      setTimeout(() => {
+        msg.delete().catch(() => {});
+      }, 2000);
+
     } catch (error) {
       console.error(`Failed to send message in channel ${channelId}:`, error);
     }
